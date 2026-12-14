@@ -18,7 +18,7 @@ No requiere administrador: se instala por usuario en `%LOCALAPPDATA%\Programs\Al
 ## Instalación silenciosa
 
 ```powershell
-.\AlphaBot_Setup_2.1.exe /VERYSILENT /NORESTART
+.\AlphaBot_Setup_2.1.1.exe /VERYSILENT /NORESTART
 ```
 
 Parámetros útiles de Inno Setup: `/DIR="ruta"`, `/NODESKTOPICON`, `/LOG`.

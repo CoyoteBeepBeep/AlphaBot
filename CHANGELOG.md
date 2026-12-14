@@ -3,6 +3,12 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 Versionado [SemVer](https://semver.org/lang/es/).
 
+## [2.1.1] - 2026-12-14
+
+### Corregido
+- Sustituye la compilación de prueba 2.1.0.
+- El instalador ya no abre el terminal antes de que el motor termine de cargar.
+
 ## [2.1.0] - 2026-12-12
 
 ### Añadido

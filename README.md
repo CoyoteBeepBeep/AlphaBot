@@ -4,7 +4,7 @@ Monitor de mercado y ejecutor de rejilla para Binance, Bybit y BingX. Aplicació
 
 ![panel](assets/screenshots/panel.png)
 
-![versión](https://img.shields.io/badge/versi%C3%B3n-2.1.0-4ade80)
+![versión](https://img.shields.io/badge/versi%C3%B3n-2.1.1-4ade80)
 ![plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11-0ea5e9)
 ![licencia](https://img.shields.io/badge/licencia-MIT-6b7280)
 ![estado](https://img.shields.io/badge/estado-estable-16a34a)
@@ -20,7 +20,7 @@ Monitor de mercado y ejecutor de rejilla para Binance, Bybit y BingX. Aplicació
 ## Instalación
 
 1. Entra en **https://alphabot.one** y pulsa el botón de descarga.
-2. Ejecuta `AlphaBot_Setup_x.y.exe` y completa el asistente (instala por usuario, sin administrador).
+2. Ejecuta `AlphaBot_Setup_2.1.1.exe` y completa el asistente (instala por usuario, sin administrador).
 3. Abre AlphaBot y pulsa **Conectar** si vas a operar.
 
 El instalador también está en [Releases](../../releases/latest) como espejo; el SHA-256 es el mismo en los dos sitios.
@@ -28,7 +28,7 @@ El instalador también está en [Releases](../../releases/latest) como espejo; e
 Instalación silenciosa para scripts:
 
 ```powershell
-.\AlphaBot_Setup_2.1.exe /VERYSILENT /NORESTART
+.\AlphaBot_Setup_2.1.1.exe /VERYSILENT /NORESTART
 ```
 
 ## Verificación
@@ -36,7 +36,7 @@ Instalación silenciosa para scripts:
 El SHA-256 está en [SHA256SUMS.txt](SHA256SUMS.txt), en la release y en la web del proyecto. Los tres deben coincidir.
 
 ```powershell
-Get-FileHash .\AlphaBot_Setup_2.1.exe -Algorithm SHA256
+Get-FileHash .\AlphaBot_Setup_2.1.1.exe -Algorithm SHA256
 ```
 
 Si el hash no coincide, no lo ejecutes.
