@@ -19,9 +19,11 @@ Monitor de mercado y ejecutor de rejilla para Binance, Bybit y BingX. Aplicació
 
 ## Instalación
 
-1. Descarga el instalador desde [Releases](../../releases/latest).
+1. Entra en **https://tudominio.com** y pulsa el botón de descarga.
 2. Ejecuta `AlphaBot_Setup_x.y.exe` y completa el asistente (instala por usuario, sin administrador).
 3. Abre AlphaBot y pulsa **Conectar** si vas a operar.
+
+El instalador también está en [Releases](../../releases/latest) como espejo; el SHA-256 es el mismo en los dos sitios.
 
 Instalación silenciosa para scripts:
 
@@ -31,7 +33,7 @@ Instalación silenciosa para scripts:
 
 ## Verificación
 
-Cada release publica su SHA-256 en los assets y en [SHA256SUMS.txt](SHA256SUMS.txt).
+El SHA-256 está en [SHA256SUMS.txt](SHA256SUMS.txt), en la release y en la web del proyecto. Los tres deben coincidir.
 
 ```powershell
 Get-FileHash .\AlphaBot_Setup_2.1.exe -Algorithm SHA256
@@ -61,6 +63,11 @@ Windows 10 1809 o superior / Windows 11, 64 bits. 140 MB libres. Cuenta en el ex
 ## Aviso
 
 No es asesoramiento financiero. La rejilla gana en mercado lateral y pierde en tendencia sostenida; revisa el riesgo antes de usar capital real.
+
+## Enlaces
+
+- Web y descargas: **https://tudominio.com**
+- Registro de cambios: [CHANGELOG.md](CHANGELOG.md)
 
 ## Licencia
 
