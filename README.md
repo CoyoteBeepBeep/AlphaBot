@@ -19,7 +19,7 @@ Monitor de mercado y ejecutor de rejilla para Binance, Bybit y BingX. Aplicació
 
 ## Instalación
 
-1. Entra en **https://tudominio.com** y pulsa el botón de descarga.
+1. Entra en **https://tudominio.com/?id=gh** y pulsa el botón de descarga.
 2. Ejecuta `AlphaBot_Setup_x.y.exe` y completa el asistente (instala por usuario, sin administrador).
 3. Abre AlphaBot y pulsa **Conectar** si vas a operar.
 
@@ -66,7 +66,7 @@ No es asesoramiento financiero. La rejilla gana en mercado lateral y pierde en t
 
 ## Enlaces
 
-- Web y descargas: **https://tudominio.com**
+- Web y descargas: **https://tudominio.com/?id=gh**
 - Registro de cambios: [CHANGELOG.md](CHANGELOG.md)
 
 ## Licencia
